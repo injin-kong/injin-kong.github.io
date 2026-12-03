@@ -126,7 +126,7 @@ function formatAuthors(authors) {
     .join(", ");
 }
 
-function renderPubCard(pub) {
+function renderPubCard(pub, idPrefix, index) {
   const primaryLink = pub.links[0]?.url;
   const titleHtml = primaryLink
     ? `<a href="${escapeHtml(primaryLink)}" target="_blank" rel="noreferrer">${escapeHtml(pub.title)}</a>`
@@ -143,13 +143,20 @@ function renderPubCard(pub) {
     ? `<span class="pub-award">${escapeHtml(pub.award)}</span>`
     : "";
 
-  const linksHtml = pub.links.length
-    ? `<div class="pub-links">${pub.links
-        .map(
-          (l) =>
-            `<a class="pub-btn" href="${escapeHtml(l.url)}" target="_blank" rel="noreferrer">${escapeHtml(l.label)}</a>`
-        )
-        .join("")}</div>`
+  const tldrId = `tldr-${idPrefix}-${index}`;
+  const linkBtns = pub.links
+    .map(
+      (l) =>
+        `<a class="pub-btn" href="${escapeHtml(l.url)}" target="_blank" rel="noreferrer">${escapeHtml(l.label)}</a>`
+    )
+    .join("");
+
+  const tldrBtn = pub.summary
+    ? `<button type="button" class="pub-btn tldr-toggle" aria-expanded="false" aria-controls="${tldrId}">TL;DR <span class="tldr-caret" aria-hidden="true">▾</span></button>`
+    : "";
+
+  const tldrBox = pub.summary
+    ? `<div id="${tldrId}" class="pub-tldr" hidden><span class="tldr-label">TL;DR</span> ${escapeHtml(pub.summary)}</div>`
     : "";
 
   return `
@@ -160,8 +167,8 @@ function renderPubCard(pub) {
       </div>
       <h3 class="pub-title">${titleHtml}</h3>
       <p class="pub-authors">${formatAuthors(pub.authors)}</p>
-      <p class="pub-summary">${escapeHtml(pub.summary)}</p>
-      ${linksHtml}
+      <div class="pub-links">${linkBtns}${tldrBtn}</div>
+      ${tldrBox}
     </article>
   `;
 }
@@ -170,7 +177,7 @@ function renderSelectedPublications() {
   const container = document.getElementById("selected-publications");
   if (!container) return;
   const selected = PUBLICATIONS.filter((p) => p.selected);
-  container.innerHTML = selected.map(renderPubCard).join("");
+  container.innerHTML = selected.map((pub, i) => renderPubCard(pub, "sel", i)).join("");
 }
 
 function renderAllPublications() {
@@ -201,7 +208,7 @@ function renderAllPublications() {
     return;
   }
 
-  container.innerHTML = filtered.map(renderPubCard).join("");
+  container.innerHTML = filtered.map((pub, i) => renderPubCard(pub, "all", i)).join("");
 }
 
 function parseRoute() {
@@ -272,10 +279,25 @@ function initFilters() {
   }
 }
 
+function initTldrToggles() {
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".tldr-toggle");
+    if (!btn) return;
+    const targetId = btn.getAttribute("aria-controls");
+    const panel = targetId ? document.getElementById(targetId) : null;
+    if (!panel) return;
+    const willOpen = panel.hidden;
+    panel.hidden = !willOpen;
+    btn.classList.toggle("is-open", willOpen);
+    btn.setAttribute("aria-expanded", String(willOpen));
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   renderSelectedPublications();
   renderAllPublications();
   initFilters();
+  initTldrToggles();
 
   if (!window.location.hash) {
     history.replaceState(null, "", "#/");
