@@ -1,5 +1,31 @@
 const PUBLICATIONS = [
   {
+    title: "TimelineBench: Evaluating Video-Editing Agents on Editable Project States",
+    authors: ["Cheyon Jin*", "Jungwoo Yang*", "Injin Kong", "Yohan Jo"],
+    venue: "ICLR 2027",
+    venueType: "conference",
+    year: 2027,
+    topics: ["agents"],
+    selected: false,
+    summary:
+      "Introduces a benchmark for evaluating interactive video-editing agents directly on editable project states.",
+    links: [{ label: "OpenReview", url: "https://openreview.net/forum?id=5GGLZvMduy" }],
+  },
+  {
+    title:
+      "Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness of Reasoning",
+    authors: ["Naeun Lee", "Hyunjong Kim", "Sunghwan Choi", "Injin Kong", "Yohan Jo"],
+    venue: "ICLR 2027",
+    venueType: "conference",
+    award: "ECCV VisPer Workshop 2026 Oral",
+    year: 2027,
+    topics: ["agents", "space"],
+    selected: false,
+    summary:
+      "Evaluates whether multimodal large language models reason effectively and faithfully from visual evidence in persuasion tasks.",
+    links: [{ label: "arXiv", url: "https://arxiv.org/abs/2605.08965" }],
+  },
+  {
     title:
       "Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language Models",
     authors: ["Injin Kong", "Sunghwan Choi", "Yohan Jo"],
@@ -52,18 +78,6 @@ const PUBLICATIONS = [
     links: [{ label: "arXiv", url: "https://arxiv.org/abs/2509.24319" }],
   },
   {
-    title: "TimelineBench: Evaluating Video-Editing Agents on Editable Project States",
-    authors: ["Cheyon Jin*", "Jungwoo Yang*", "Injin Kong", "Yohan Jo"],
-    venue: "NeurIPS IAEval Workshop 2026",
-    venueType: "workshop",
-    year: 2026,
-    topics: ["agents"],
-    selected: false,
-    summary:
-      "Introduces a benchmark for evaluating interactive video-editing agents directly on editable project states.",
-    links: [],
-  },
-  {
     title: "SelfSearch: Reward-Free Search for Self-Improving Agents",
     authors: ["Jungwoo Yang", "Injin Kong", "Yohan Jo"],
     venue: "Preprint 2026",
@@ -74,20 +88,6 @@ const PUBLICATIONS = [
     summary:
       "Proposes a reward-free search procedure where LLM agents improve themselves using records of previous self-modification episodes.",
     links: [{ label: "arXiv", url: "https://arxiv.org/abs/2609.37968" }],
-  },
-  {
-    title:
-      "Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness of Reasoning",
-    authors: ["Naeun Lee", "Hyunjong Kim", "Sunghwan Choi", "Injin Kong", "Yohan Jo"],
-    venue: "ECCV VisPer Workshop 2026",
-    venueType: "workshop",
-    award: "Oral",
-    year: 2026,
-    topics: ["agents", "space"],
-    selected: false,
-    summary:
-      "Evaluates whether multimodal large language models reason effectively and faithfully from visual evidence in persuasion tasks.",
-    links: [{ label: "arXiv", url: "https://arxiv.org/abs/2605.08965" }],
   },
   {
     title: "Style Extraction on Text Embeddings Using VAE and Parallel Dataset",
@@ -194,6 +194,7 @@ function renderAllPublications() {
       pub.title.toLowerCase().includes(q) ||
       pub.authors.some((a) => a.toLowerCase().includes(q)) ||
       pub.venue.toLowerCase().includes(q) ||
+      (pub.award && pub.award.toLowerCase().includes(q)) ||
       pub.summary.toLowerCase().includes(q);
     return matchesTopic && matchesYear && matchesQuery;
   });
