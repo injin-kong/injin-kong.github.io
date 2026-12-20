@@ -79,7 +79,11 @@ const PUBLICATIONS = [
     selected: true,
     summary:
       "Investigates internal mechanisms behind value expression in LLMs, showing how similar behavioral outputs can arise from distinct intrinsic and prompt-induced circuits.",
-    links: [{ label: "arXiv", url: "https://arxiv.org/abs/2509.24319" }],
+    links: [
+      { label: "PMLR", url: "https://proceedings.mlr.press/v306/han26q.html" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2509.24319" },
+      { label: "GitHub", url: "https://github.com/holi-lab/ValueMechanism" },
+    ],
   },
   {
     title: "SelfSearch: Reward-Free Search for Self-Improving Agents",
