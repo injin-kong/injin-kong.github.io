@@ -62,7 +62,11 @@ const PUBLICATIONS = [
     selected: true,
     summary:
       "Compares internal representations and circuits before and after diffusion post-training, revealing how computation shifts toward earlier layers on globally constrained tasks.",
-    links: [{ label: "arXiv", url: "https://arxiv.org/abs/2601.14758" }],
+    links: [
+      { label: "ACL Anthology", url: "https://aclanthology.org/2026.emnlp-main.1072/" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2601.14758" },
+      { label: "GitHub", url: "https://github.com/holi-lab/Mechanism-Shift" },
+    ],
   },
   {
     title:
