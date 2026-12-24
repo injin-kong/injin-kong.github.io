@@ -796,6 +796,10 @@ h3 {
   align-items: baseline;
 }
 
+.cv-row.has-logo {
+  align-items: center;
+}
+
 .cv-date {
   color: var(--muted);
   font-size: 0.86rem;
@@ -804,6 +808,24 @@ h3 {
 
 .cv-detail {
   font-size: 0.94rem;
+}
+
+.cv-detail-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cv-logo {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  object-fit: contain;
+  display: block;
+}
+
+.cv-detail-body {
+  min-width: 0;
 }
 
 .cv-detail p {
