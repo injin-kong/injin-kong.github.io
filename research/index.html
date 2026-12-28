@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Research &amp; Publications — Injin Kong (공인진) | Diffusion Language Models &amp; Mechanistic
+      Interpretability
+    </title>
+    <meta
+      name="description"
+      content="Research and publications by Injin Kong (공인진) at Seoul National University (HOLI LAB): diffusion language models, masked diffusion, hidden-state diffusion, representation geometry, mechanistic interpretability, and AI agents."
+    />
+    <meta
+      name="keywords"
+      content="Injin Kong publications, 공인진 논문, Diffusion Language Models, Masked Diffusion Language Models, Mechanistic Interpretability, Representation Geometry, Hidden-State Diffusion, EMNLP 2026, ICML 2026, ICLR 2027"
+    />
+    <meta name="author" content="Injin Kong (공인진)" />
+    <link rel="canonical" href="https://injin-kong.github.io/research/" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Injin Kong" />
+    <meta property="og:title" content="Research &amp; Publications — Injin Kong (공인진)" />
+    <meta
+      property="og:description"
+      content="Publications on diffusion language models, mechanistic interpretability, representation geometry, hidden-state diffusion, and AI agents at Seoul National University."
+    />
+    <meta property="og:url" content="https://injin-kong.github.io/research/" />
+    <meta property="og:image" content="https://injin-kong.github.io/source/InjinKong.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Research &amp; Publications — Injin Kong (공인진)" />
+    <meta
+      name="twitter:description"
+      content="Publications on diffusion language models, mechanistic interpretability, representation geometry, and AI agents."
+    />
+    <meta name="twitter:image" content="https://injin-kong.github.io/source/InjinKong.jpg" />
+
+    <!-- Structured Data (Schema.org CollectionPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Research & Publications — Injin Kong",
+        "url": "https://injin-kong.github.io/research/",
+        "author": {
+          "@type": "Person",
+          "name": "Injin Kong",
+          "alternateName": "공인진",
+          "url": "https://injin-kong.github.io/"
+        },
+        "hasPart": [
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "TimelineBench: Evaluating Video-Editing Agents on Editable Project States",
+            "datePublished": "2027",
+            "url": "https://openreview.net/forum?id=5GGLZvMduy"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness of Reasoning",
+            "datePublished": "2027",
+            "url": "https://arxiv.org/abs/2605.08965"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language Models",
+            "datePublished": "2026",
+            "url": "https://injin-kong.github.io/papers/unmask-the-state/"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State Replacement",
+            "datePublished": "2026",
+            "url": "https://injin-kong.github.io/papers/hidden-state-diffusion/"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Mechanism Shift During Post-training from Autoregressive to Masked Diffusion Language Models",
+            "datePublished": "2026",
+            "url": "https://injin-kong.github.io/papers/mechanism-shift/"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models",
+            "datePublished": "2026",
+            "url": "https://injin-kong.github.io/papers/dual-mechanisms/"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "SelfSearch: Reward-Free Search for Self-Improving Agents",
+            "datePublished": "2026",
+            "url": "https://arxiv.org/abs/2609.37968"
+          },
+          {
+            "@type": "ScholarlyArticle",
+            "headline": "Style Extraction on Text Embeddings Using VAE and Parallel Dataset",
+            "datePublished": "2025",
+            "url": "https://arxiv.org/abs/2502.08668"
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <script
+      data-goatcounter="https://injinkong.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-title" href="../">Injin Kong</a>
+        <div class="header-nav-row">
+          <nav class="site-nav" aria-label="Main navigation">
+            <a href="../" class="nav-link">Home</a>
+            <a href="./" class="nav-link is-active" aria-current="page">Research</a>
+            <a href="../news/" class="nav-link">News</a>
+            <a href="../cv/" class="nav-link">CV</a>
+          </nav>
+          <div class="header-icons" aria-label="External profiles">
+            <a
+              class="icon-link"
+              href="mailto:mtkong77@snu.ac.kr"
+              aria-label="Email: mtkong77@snu.ac.kr"
+              title="mtkong77@snu.ac.kr"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"
+                />
+              </svg>
+            </a>
+            <a
+              class="icon-link"
+              href="https://scholar.google.com/citations?user=bC_mpu4AAAAJ&hl=ko&oi=ao"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Google Scholar"
+              title="Google Scholar"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3Zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9ZM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72Z"
+                />
+              </svg>
+            </a>
+            <a
+              class="icon-link"
+              href="https://www.linkedin.com/in/injin-kong-0a83a3317/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-11 6.75H5.5v8.5H8v-8.5Zm-1.25-3.8a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9ZM18.5 13.4c0-2.43-1.3-3.85-3.36-3.85-1.55 0-2.25.85-2.64 1.45v-1.25H10v8.5h2.5v-4.5c0-1.2.23-2.36 1.72-2.36 1.47 0 1.48 1.38 1.48 2.44v4.42h2.8V13.4Z"
+                />
+              </svg>
+            </a>
+            <a
+              class="icon-link"
+              href="../source/Injin_Kong_CV.pdf"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="CV (PDF)"
+              title="CV (PDF)"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 2.5L17.5 8H14V4.5ZM8 12h8v1.6H8V12Zm0 3.6h8v1.6H8v-1.6Z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container">
+      <section class="research-header" aria-labelledby="research-heading">
+        <h1 id="research-heading">Research</h1>
+        <p class="page-lead">
+          Most language models model the space of language through three choices:
+          <strong>(1) discrete tokens</strong>, <strong>(2) left-to-right generation</strong>, and
+          <strong>(3) a Transformer architecture</strong>. I analyze the geometry of language and
+          representation spaces to question these choices, explore alternatives such as tokenization
+          and diffusion language models, and extend them to
+          <strong>real-world reasoning and agentic systems</strong>.
+        </p>
+        <ul class="keyword-list" aria-label="Research keywords">
+          <li class="keyword-tag">Diffusion Language Models</li>
+          <li class="keyword-tag">Masked Diffusion Language Models</li>
+          <li class="keyword-tag">Mechanistic Interpretability</li>
+          <li class="keyword-tag">Representation Geometry</li>
+          <li class="keyword-tag">Hidden-State Diffusion</li>
+        </ul>
+      </section>
+
+      <section class="publications-section" aria-labelledby="all-pubs-heading">
+        <h2 id="all-pubs-heading">Publications</h2>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter publications by topic">
+          <button
+            type="button"
+            class="filter-tab is-active"
+            data-topic="all"
+            aria-pressed="true"
+          >
+            All work
+          </button>
+          <button
+            type="button"
+            class="filter-tab tab-space"
+            data-topic="space"
+            aria-pressed="false"
+          >
+            Space &amp; mechanisms
+          </button>
+          <button
+            type="button"
+            class="filter-tab tab-diffusion"
+            data-topic="diffusion"
+            aria-pressed="false"
+          >
+            Diffusion &amp; generation
+          </button>
+          <button
+            type="button"
+            class="filter-tab tab-agents"
+            data-topic="agents"
+            aria-pressed="false"
+          >
+            Agents &amp; reasoning
+          </button>
+        </div>
+
+        <div class="filter-controls">
+          <label class="sr-only" for="pub-search">Search publications</label>
+          <input
+            id="pub-search"
+            type="search"
+            class="search-input"
+            placeholder="Search titles, authors, or venues…"
+            autocomplete="off"
+          />
+          <label class="sr-only" for="pub-year">Publication year</label>
+          <select id="pub-year" class="year-select">
+            <option value="all">All years</option>
+            <option value="2027">2027</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+
+        <div class="pub-meta-bar">
+          <span id="pub-count" class="pub-count">8 publications</span>
+          <span class="equal-note">* Equal contribution</span>
+        </div>
+
+        <div id="all-publications" class="pub-list">
+          <article
+            class="pub-card"
+            data-topics="agents"
+            data-year="2027"
+            data-search="TimelineBench: Evaluating Video-Editing Agents on Editable Project States Cheyon Jin Jungwoo Yang Injin Kong Yohan Jo ICLR 2027 benchmark video editing agents editable project states"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">ICLR 2027</span>
+            </div>
+            <h3 class="pub-title">
+              <a
+                href="https://openreview.net/forum?id=5GGLZvMduy"
+                target="_blank"
+                rel="noreferrer"
+              >
+                TimelineBench: Evaluating Video-Editing Agents on Editable Project States
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Cheyon Jin*, Jungwoo Yang*, <strong>Injin Kong</strong>, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a
+                class="pub-btn"
+                href="https://openreview.net/forum?id=5GGLZvMduy"
+                target="_blank"
+                rel="noreferrer"
+                >OpenReview</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-0"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-0" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Introduces a benchmark for evaluating
+              interactive video-editing agents directly on editable project states.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="agents space"
+            data-year="2027"
+            data-search="Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness of Reasoning Naeun Lee Hyunjong Kim Sunghwan Choi Injin Kong Yohan Jo ICLR 2027 ECCV VisPer Workshop 2026 Oral multimodal large language models visual persuasion faithfulness"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">ICLR 2027</span>
+              <span class="pub-award">ECCV VisPer Workshop 2026 Oral</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2605.08965" target="_blank" rel="noreferrer">
+                Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and Faithfulness
+                of Reasoning
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Naeun Lee, Hyunjong Kim, Sunghwan Choi, <strong>Injin Kong</strong>, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2605.08965"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-1"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-1" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Evaluates whether multimodal large language
+              models reason effectively and faithfully from visual evidence in persuasion tasks.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="diffusion"
+            data-year="2026"
+            data-search="Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language Models Injin Kong Sunghwan Choi Yohan Jo Preprint 2026 masked diffusion inference selective state adaptation diffusion language models"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-preprint">Preprint 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="../papers/unmask-the-state/">
+                Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language
+                Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong</strong>, Sunghwan Choi, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="../papers/unmask-the-state/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2609.33355"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-2"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-2" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Organizes masked diffusion inference along five
+              axes and introduces selective state adaptation via lightweight detectors that adapt
+              only when strategy reversals yield high utility gains.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="space diffusion"
+            data-year="2026"
+            data-search="Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State Replacement Injin Kong Hyoungjoon Lee Yohan Jo ICML FoGen Workshop 2026 representation geometry hidden-state diffusion continuous diffusion Transformer prefix"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-workshop">ICML FoGen Workshop 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="../papers/hidden-state-diffusion/">
+                Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State
+                Replacement
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong</strong>, Hyoungjoon Lee, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="../papers/hidden-state-diffusion/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2605.14368"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-3"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-3" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Analyzes the geometry of pretrained Transformer
+              hidden-state spaces to determine where continuous diffusion should enter the network
+              and replace prefix computation.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="space diffusion"
+            data-year="2026"
+            data-search="Mechanism Shift During Post-training from Autoregressive to Masked Diffusion Language Models Injin Kong Hyoungjoon Lee Yohan Jo EMNLP 2026 ACL Anthology GitHub mechanistic interpretability circuits masked diffusion language models"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">EMNLP 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="../papers/mechanism-shift/">
+                Mechanism Shift During Post-training from Autoregressive to Masked Diffusion
+                Language Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong*</strong>, Hyoungjoon Lee*, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="../papers/mechanism-shift/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://aclanthology.org/2026.emnlp-main.1072/"
+                target="_blank"
+                rel="noreferrer"
+                >ACL Anthology</a
+              >
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2601.14758"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <a
+                class="pub-btn"
+                href="https://github.com/holi-lab/Mechanism-Shift"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-4"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-4" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Compares internal representations and circuits
+              before and after diffusion post-training, revealing how computation shifts toward
+              earlier layers on globally constrained tasks.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="space"
+            data-year="2026"
+            data-search="Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models Jongwook Han Jongwon Lim Injin Kong Yohan Jo ICML 2026 PMLR GitHub mechanistic interpretability circuits value expression"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">ICML 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="../papers/dual-mechanisms/">
+                Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large
+                Language Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Jongwook Han*, Jongwon Lim*, <strong>Injin Kong</strong>, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="../papers/dual-mechanisms/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://proceedings.mlr.press/v306/han26q.html"
+                target="_blank"
+                rel="noreferrer"
+                >PMLR</a
+              >
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2509.24319"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <a
+                class="pub-btn"
+                href="https://github.com/holi-lab/ValueMechanism"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-5"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-5" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Investigates internal mechanisms behind value
+              expression in LLMs, showing how similar behavioral outputs can arise from distinct
+              intrinsic and prompt-induced circuits.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="agents"
+            data-year="2026"
+            data-search="SelfSearch: Reward-Free Search for Self-Improving Agents Jungwoo Yang Injin Kong Yohan Jo Preprint 2026 reward-free search self-improving agents"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-preprint">Preprint 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2609.37968" target="_blank" rel="noreferrer">
+                SelfSearch: Reward-Free Search for Self-Improving Agents
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Jungwoo Yang, <strong>Injin Kong</strong>, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2609.37968"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-6"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-6" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Proposes a reward-free search procedure where
+              LLM agents improve themselves using records of previous self-modification episodes.
+            </div>
+          </article>
+
+          <article
+            class="pub-card"
+            data-topics="space"
+            data-year="2025"
+            data-search="Style Extraction on Text Embeddings Using VAE and Parallel Dataset Injin Kong Shinyee Kang Yuna Park Sooyong Kim Sanghyun Park Preprint 2025 representation geometry text embeddings VAE style extraction"
+          >
+            <div class="pub-top">
+              <span class="venue-badge venue-preprint">Preprint 2025</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="https://arxiv.org/abs/2502.08668" target="_blank" rel="noreferrer">
+                Style Extraction on Text Embeddings Using VAE and Parallel Dataset
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong</strong>, Shinyee Kang, Yuna Park, Sooyong Kim, Sanghyun Park
+            </p>
+            <div class="pub-links">
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2502.08668"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-all-7"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-all-7" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Proposes a VAE-based method for disentangling
+              and extracting style structure within text embedding spaces using a parallel dataset.
+            </div>
+          </article>
+        </div>
+
+        <div id="pub-empty" class="empty-state" hidden>
+          No publications match the current filter.
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 Injin Kong</span>
+      </div>
+    </footer>
+
+    <script src="../app.js" defer></script>
+  </body>
+</html>

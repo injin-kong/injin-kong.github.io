@@ -3,11 +3,117 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Injin Kong (공인진) — M.S. Student in Data Science, Seoul National University</title>
     <meta
       name="description"
-      content="Injin Kong — M.S. student in Data Science at Seoul National University (HOLI LAB). Research on representation spaces, diffusion language models, internal mechanisms of Transformers, and AI agents."
+      content="Injin Kong (공인진), M.S. student in Data Science at Seoul National University (HOLI LAB), advised by Prof. Yohan Jo. Research on diffusion language models, mechanistic interpretability, representation geometry, and AI agents."
     />
-    <title>Injin Kong</title>
+    <meta
+      name="keywords"
+      content="Injin Kong, 공인진, Seoul National University, HOLI LAB, Diffusion Language Models, Masked Diffusion Language Models, Mechanistic Interpretability, Representation Geometry, Hidden-State Diffusion, Large Language Models"
+    />
+    <meta name="author" content="Injin Kong (공인진)" />
+    <link rel="canonical" href="https://injin-kong.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Injin Kong" />
+    <meta
+      property="og:title"
+      content="Injin Kong (공인진) — Seoul National University, HOLI LAB"
+    />
+    <meta
+      property="og:description"
+      content="M.S. student in Data Science at Seoul National University (HOLI LAB). Research on diffusion language models, mechanistic interpretability, representation geometry, and hidden-state diffusion."
+    />
+    <meta property="og:url" content="https://injin-kong.github.io/" />
+    <meta property="og:image" content="https://injin-kong.github.io/source/InjinKong.jpg" />
+    <meta property="og:image:alt" content="Portrait of Injin Kong" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Injin Kong (공인진) — Seoul National University, HOLI LAB"
+    />
+    <meta
+      name="twitter:description"
+      content="Research on diffusion language models, mechanistic interpretability, representation geometry, and AI agents at Seoul National University (HOLI LAB)."
+    />
+    <meta name="twitter:image" content="https://injin-kong.github.io/source/InjinKong.jpg" />
+
+    <!-- Legacy hash route redirect -->
+    <script>
+      (function () {
+        var h = (window.location.hash || "").replace(/^#\/?/, "").toLowerCase();
+        if (h === "research" || h === "papers") window.location.replace("research/");
+        else if (h === "news") window.location.replace("news/");
+        else if (h === "cv") window.location.replace("cv/");
+      })();
+    </script>
+
+    <!-- Structured Data (Schema.org ProfilePage & Person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://injin-kong.github.io/",
+        "name": "Injin Kong (공인진)",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Injin Kong",
+          "alternateName": ["공인진", "Injin Kong (공인진)"],
+          "url": "https://injin-kong.github.io/",
+          "image": "https://injin-kong.github.io/source/InjinKong.jpg",
+          "email": "mailto:mtkong77@snu.ac.kr",
+          "jobTitle": "M.S. Student in Data Science",
+          "description": "M.S. student in Data Science at Seoul National University (HOLI LAB), advised by Prof. Yohan Jo. Researching diffusion language models, mechanistic interpretability, representation geometry, and hidden-state diffusion.",
+          "affiliation": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Seoul National University",
+              "url": "https://www.snu.ac.kr/"
+            },
+            {
+              "@type": "ResearchOrganization",
+              "name": "HOLI LAB",
+              "url": "https://yohanjo.github.io/"
+            }
+          ],
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Seoul National University"
+            },
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Yonsei University"
+            },
+            {
+              "@type": "HighSchool",
+              "name": "Hana Academy Seoul"
+            }
+          ],
+          "knowsAbout": [
+            "Diffusion Language Models",
+            "Masked Diffusion Language Models",
+            "Mechanistic Interpretability",
+            "Representation Geometry",
+            "Hidden-State Diffusion",
+            "Large Language Models",
+            "AI Agents"
+          ],
+          "sameAs": [
+            "https://scholar.google.com/citations?user=bC_mpu4AAAAJ&hl=ko&oi=ao",
+            "https://www.linkedin.com/in/injin-kong-0a83a3317/",
+            "https://github.com/injin-kong"
+          ]
+        }
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,19 +121,24 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script
+      data-goatcounter="https://injinkong.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="site-header">
       <div class="header-inner">
-        <a class="site-title" href="#/" data-route="home">Injin Kong</a>
+        <a class="site-title" href="./">Injin Kong</a>
         <div class="header-nav-row">
           <nav class="site-nav" aria-label="Main navigation">
-            <a href="#/" data-route="home" class="nav-link is-active">Home</a>
-            <a href="#/research" data-route="research" class="nav-link">Research</a>
-            <a href="#/news" data-route="news" class="nav-link">News</a>
-            <a href="#/cv" data-route="cv" class="nav-link">CV</a>
+            <a href="./" class="nav-link is-active" aria-current="page">Home</a>
+            <a href="research/" class="nav-link">Research</a>
+            <a href="news/" class="nav-link">News</a>
+            <a href="cv/" class="nav-link">CV</a>
           </nav>
           <div class="header-icons" aria-label="External profiles">
             <a
@@ -94,516 +205,314 @@
     </header>
 
     <main id="main-content" class="container">
-      <!-- ===================== HOME VIEW ===================== -->
-      <div id="view-home" class="page-view is-active" data-view="home">
-        <section class="intro-section" aria-labelledby="intro-heading">
-          <div class="intro-header">
-            <h1 id="intro-heading">Injin Kong</h1>
-            <p class="intro-subtitle">
-              M.S. Student, Graduate School of Data Science · Seoul National University
-            </p>
-          </div>
+      <section class="intro-section" aria-labelledby="intro-heading">
+        <div class="intro-header">
+          <h1 id="intro-heading">Injin Kong <span class="name-ko" lang="ko">(공인진)</span></h1>
+          <p class="intro-subtitle">
+            M.S. Student, Graduate School of Data Science · Seoul National University
+          </p>
+        </div>
 
-          <div class="intro-body">
-            <figure class="profile-figure">
+        <div class="intro-body">
+          <figure class="profile-figure">
+            <picture>
+              <source srcset="source/InjinKong-web.webp" type="image/webp" />
               <img
                 class="profile-photo"
                 src="source/InjinKong.jpg"
-                alt="Portrait of Injin Kong"
+                alt="Portrait of Injin Kong (공인진)"
+                width="210"
+                height="256"
+                fetchpriority="high"
+                decoding="async"
               />
-            </figure>
+            </picture>
+          </figure>
 
-            <div class="intro-text">
-              <p>
-                I am an M.S. student in Data Science at Seoul National University, where I am
-                fortunate to be advised by Prof.
-                <a href="https://yohanjo.github.io/" target="_blank" rel="noreferrer">Yohan Jo</a>
-                in
-                <a href="https://yohanjo.github.io/" target="_blank" rel="noreferrer">HOLI LAB</a>.
-                Previously, I received my B.S. in Mathematics from Seoul National University.
-              </p>
-
-              <p>
-                I think of modern language modeling as a stack of three design choices: 
-                modeling the space of knowledge via <strong>(1) natural language and discrete tokens</strong>, 
-                formulating generation as <strong>(2) left-to-right prediction</strong>, 
-                and computing it with <strong>(3) a Transformer</strong>. 
-                My research asks <em>whether these choices are necessary—or just one successful combination</em>.
-                By analyzing the geometry of language and internal representation spaces, I aim to understand and redesign how models learn, organize, and use knowledge.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section class="home-section" aria-labelledby="selected-pubs-heading">
-          <div class="section-header">
-            <h2 id="selected-pubs-heading">Selected publications</h2>
-            <a class="section-link" href="#/research" data-route="research"
-              >All publications →</a
-            >
-          </div>
-          <div id="selected-publications" class="pub-list"></div>
-          <p class="equal-note">* Equal contribution</p>
-        </section>
-
-        <section class="home-section" aria-labelledby="news-heading">
-          <div class="section-header">
-            <h2 id="news-heading">News</h2>
-            <a class="section-link" href="#/news" data-route="news">All news →</a>
-          </div>
-          <ul class="news-list">
-            <li class="news-item">
-              <span class="news-date">Dec 2026</span>
-              <p>
-                Two papers accepted to <strong>ICLR 2027</strong>:
-                <a
-                  href="https://openreview.net/forum?id=5GGLZvMduy"
-                  target="_blank"
-                  rel="noreferrer"
-                  >TimelineBench</a
-                >
-                and
-                <a href="https://arxiv.org/abs/2605.08965" target="_blank" rel="noreferrer"
-                  >Can MLLMs Reason About Visual Persuasion?</a
-                >
-              </p>
-            </li>
-            <li class="news-item">
-              <span class="news-date">Oct 2026</span>
-              <p>
-                <a
-                  href="https://openreview.net/forum?id=5GGLZvMduy"
-                  target="_blank"
-                  rel="noreferrer"
-                  >TimelineBench</a
-                >
-                accepted to <strong>NeurIPS 2026 IAEval Workshop</strong>; serving as a Main
-                Conference Reviewer for <strong>ICLR 2027</strong> and Workshop Reviewer for
-                <strong>NeurIPS 2026 Diffusion Language Models Workshop</strong>.
-              </p>
-            </li>
-            <li class="news-item">
-              <span class="news-date">Sep 2026</span>
-              <p>
-                Released two preprints on arXiv:
-                <a href="https://arxiv.org/abs/2609.33355" target="_blank" rel="noreferrer"
-                  >Unmask the State</a
-                >
-                and
-                <a href="https://arxiv.org/abs/2609.37968" target="_blank" rel="noreferrer"
-                  >SelfSearch</a
-                >.
-              </p>
-            </li>
-          </ul>
-        </section>
-
-        <section class="home-section" aria-labelledby="background-heading">
-          <div class="section-header">
-            <h2 id="background-heading">Background</h2>
-          </div>
-          <div class="prose">
+          <div class="intro-text">
             <p>
-              Before graduate school, I studied Mathematics at Seoul National University and
-              co-founded <strong>Aardvark</strong>, an AI EdTech startup where I served as Chief
-              Scientific Officer and built LLM-based English learning materials.
+              I am an M.S. student in Data Science at Seoul National University, where I am fortunate
+              to be advised by Prof.
+              <a href="https://yohanjo.github.io/" target="_blank" rel="noreferrer">Yohan Jo</a>
+              in
+              <a href="https://yohanjo.github.io/" target="_blank" rel="noreferrer">HOLI LAB</a>.
+              Previously, I received my B.S. in Mathematics from Seoul National University.
             </p>
+
             <p>
-              In that work, language models wrote fluent passages but often failed to create
-              matching exercises at the desired difficulty or format. I could fix the outputs, but I
-              could not explain why they failed. That experience shifted my focus from building
-              applications to understanding how language generation works and how models should be
-              designed.
+              I think of modern language modeling as a stack of three design choices: modeling the
+              space of knowledge via <strong>(1) natural language and discrete tokens</strong>,
+              formulating generation as <strong>(2) left-to-right prediction</strong>, and computing
+              it with <strong>(3) a Transformer</strong>. My research asks
+              <em>whether these choices are necessary—or just one successful combination</em>. By
+              analyzing the geometry of language and internal representation spaces, I aim to
+              understand and redesign how models learn, organize, and use knowledge—spanning
+              diffusion language models, masked diffusion, hidden-state diffusion, and mechanistic
+              interpretability.
             </p>
           </div>
-        </section>
-      </div>
-
-      <!-- ===================== RESEARCH VIEW ===================== -->
-      <div id="view-research" class="page-view" data-view="research" hidden>
-        <section class="research-header" aria-labelledby="research-heading">
-          <h1 id="research-heading">Research</h1>
-          <p class="page-lead">
-            Most language models model the space of language through three choices:
-            <strong>(1) discrete tokens</strong>, <strong>(2) left-to-right generation</strong>,
-            and <strong>(3) a Transformer architecture</strong>. I analyze the geometry of language
-            and representation spaces to question these choices, explore alternatives such as
-            tokenization and diffusion language models, and extend them to
-            <strong>real-world reasoning and agentic systems</strong>.
-          </p>
-        </section>
-
-        <section class="publications-section" aria-labelledby="all-pubs-heading">
-          <h2 id="all-pubs-heading">Publications</h2>
-
-          <div class="filter-tabs" role="tablist" aria-label="Filter publications by topic">
-            <button
-              type="button"
-              class="filter-tab is-active"
-              data-topic="all"
-              aria-pressed="true"
-            >
-              All work
-            </button>
-            <button
-              type="button"
-              class="filter-tab tab-space"
-              data-topic="space"
-              aria-pressed="false"
-            >
-              Space &amp; mechanisms
-            </button>
-            <button
-              type="button"
-              class="filter-tab tab-diffusion"
-              data-topic="diffusion"
-              aria-pressed="false"
-            >
-              Diffusion &amp; generation
-            </button>
-            <button
-              type="button"
-              class="filter-tab tab-agents"
-              data-topic="agents"
-              aria-pressed="false"
-            >
-              Agents &amp; reasoning
-            </button>
-          </div>
-
-          <div class="filter-controls">
-            <label class="sr-only" for="pub-search">Search publications</label>
-            <input
-              id="pub-search"
-              type="search"
-              class="search-input"
-              placeholder="Search titles, authors, or venues…"
-              autocomplete="off"
-            />
-            <label class="sr-only" for="pub-year">Publication year</label>
-            <select id="pub-year" class="year-select">
-              <option value="all">All years</option>
-              <option value="2027">2027</option>
-              <option value="2026">2026</option>
-              <option value="2025">2025</option>
-            </select>
-          </div>
-
-          <div class="pub-meta-bar">
-            <span id="pub-count" class="pub-count">8 publications</span>
-            <span class="equal-note">* Equal contribution</span>
-          </div>
-
-          <div id="all-publications" class="pub-list"></div>
-        </section>
-      </div>
-
-      <!-- ===================== NEWS VIEW ===================== -->
-      <div id="view-news" class="page-view" data-view="news" hidden>
-        <section class="news-page-header" aria-labelledby="news-page-heading">
-          <h1 id="news-page-heading">News</h1>
-          <p class="intro-subtitle">Monthly updates on papers, workshops, and academic service.</p>
-        </section>
-
-        <div class="news-timeline">
-          <section class="news-month-group" aria-labelledby="news-2026-12">
-            <h2 id="news-2026-12" class="news-month-heading">Dec 2026</h2>
-            <ul class="news-month-items">
-              <li>
-                <a
-                  href="https://openreview.net/forum?id=5GGLZvMduy"
-                  target="_blank"
-                  rel="noreferrer"
-                  >TimelineBench: Evaluating Video-Editing Agents on Editable Project States</a
-                >
-                accepted to <strong>ICLR 2027</strong>.
-              </li>
-              <li>
-                <a href="https://arxiv.org/abs/2605.08965" target="_blank" rel="noreferrer"
-                  >Can MLLMs Reason About Visual Persuasion? Evaluating the Efficacy and
-                  Faithfulness of Reasoning</a
-                >
-                accepted to <strong>ICLR 2027</strong>.
-              </li>
-            </ul>
-          </section>
-
-          <section class="news-month-group" aria-labelledby="news-2026-10">
-            <h2 id="news-2026-10" class="news-month-heading">Oct 2026</h2>
-            <ul class="news-month-items">
-              <li>
-                <a
-                  href="https://openreview.net/forum?id=5GGLZvMduy"
-                  target="_blank"
-                  rel="noreferrer"
-                  >TimelineBench: Evaluating Video-Editing Agents on Editable Project States</a
-                >
-                accepted to <strong>NeurIPS 2026 IAEval Workshop</strong>.
-              </li>
-              <li>
-                Serving as a <strong>Main Conference Reviewer</strong> for
-                <strong>ICLR 2027</strong>.
-              </li>
-              <li>
-                Serving as a Workshop Reviewer for the
-                <strong>NeurIPS 2026 Workshop on Diffusion Language Models</strong>.
-              </li>
-            </ul>
-          </section>
-
-          <section class="news-month-group" aria-labelledby="news-2026-09">
-            <h2 id="news-2026-09" class="news-month-heading">Sep 2026</h2>
-            <ul class="news-month-items">
-              <li>
-                Released
-                <a href="https://arxiv.org/abs/2609.33355" target="_blank" rel="noreferrer"
-                  >Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language
-                  Models</a
-                >
-                on arXiv.
-              </li>
-              <li>
-                Released
-                <a href="https://arxiv.org/abs/2609.37968" target="_blank" rel="noreferrer"
-                  >SelfSearch: Reward-Free Search for Self-Improving Agents</a
-                >
-                on arXiv.
-              </li>
-            </ul>
-          </section>
-
-          <section class="news-month-group" aria-labelledby="news-2026-08">
-            <h2 id="news-2026-08" class="news-month-heading">Aug 2026</h2>
-            <ul class="news-month-items">
-              <li>
-                <a
-                  href="https://aclanthology.org/2026.emnlp-main.1072/"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Mechanism Shift During Post-training from Autoregressive to Masked Diffusion
-                  Language Models</a
-                >
-                accepted to <strong>EMNLP 2026</strong>.
-              </li>
-              <li>
-                <a href="https://arxiv.org/abs/2605.08965" target="_blank" rel="noreferrer"
-                  >Can MLLMs Reason About Visual Persuasion?</a
-                >
-                accepted to <strong>ECCV 2026 VisPer Workshop</strong> (<strong>Oral</strong>).
-              </li>
-            </ul>
-          </section>
-
-          <section class="news-month-group" aria-labelledby="news-2026-05">
-            <h2 id="news-2026-05" class="news-month-heading">May 2026</h2>
-            <ul class="news-month-items">
-              <li>
-                <a
-                  href="https://proceedings.mlr.press/v306/han26q.html"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large
-                  Language Models</a
-                >
-                accepted to <strong>ICML 2026</strong>.
-              </li>
-              <li>
-                <a href="https://arxiv.org/abs/2605.14368" target="_blank" rel="noreferrer"
-                  >Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State
-                  Replacement</a
-                >
-                accepted to <strong>ICML 2026 FoGen Workshop</strong>.
-              </li>
-              <li>
-                Served as a Workshop Reviewer for the
-                <strong>ICML 2026 Workshop on Pluralistic Alignment</strong>.
-              </li>
-            </ul>
-          </section>
-
-          <section class="news-month-group" aria-labelledby="news-2025-03">
-            <h2 id="news-2025-03" class="news-month-heading">Mar 2025</h2>
-            <ul class="news-month-items">
-              <li>
-                Started my M.S. in Data Science at Seoul National University and joined
-                <a href="https://yohanjo.github.io/" target="_blank" rel="noreferrer">HOLI LAB</a>.
-              </li>
-            </ul>
-          </section>
         </div>
-      </div>
+      </section>
 
-      <!-- ===================== CV VIEW ===================== -->
-      <div id="view-cv" class="page-view" data-view="cv" hidden>
-        <section class="cv-header" aria-labelledby="cv-heading">
-          <div>
-            <h1 id="cv-heading">Curriculum Vitae</h1>
-            <p class="intro-subtitle">
-              Seoul National University · mtkong77@snu.ac.kr
+      <section class="home-section" aria-labelledby="selected-pubs-heading">
+        <div class="section-header">
+          <h2 id="selected-pubs-heading">Selected publications</h2>
+          <a class="section-link" href="research/">All publications →</a>
+        </div>
+
+        <div id="selected-publications" class="pub-list">
+          <article class="pub-card">
+            <div class="pub-top">
+              <span class="venue-badge venue-preprint">Preprint 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="papers/unmask-the-state/">
+                Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language
+                Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong</strong>, Sunghwan Choi, Yohan Jo
             </p>
-          </div>
-          <a
-            class="chip chip-primary"
-            href="source/Injin_Kong_CV.pdf"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Download PDF ↗
-          </a>
-        </section>
+            <div class="pub-links">
+              <a class="pub-btn" href="papers/unmask-the-state/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2609.33355"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-sel-0"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-sel-0" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Organizes masked diffusion inference along five
+              axes and introduces selective state adaptation via lightweight detectors that adapt
+              only when strategy reversals yield high utility gains.
+            </div>
+          </article>
 
-        <section class="cv-section" aria-labelledby="cv-edu">
-          <h2 id="cv-edu">Education</h2>
-          <div class="cv-entries">
-            <div class="cv-row has-logo">
-              <span class="cv-date">Mar 2025 – Present</span>
-              <div class="cv-detail cv-detail-with-logo">
-                <img
-                  class="cv-logo"
-                  src="source/logos/snu.svg"
-                  alt="Seoul National University emblem"
-                  loading="lazy"
-                />
-                <div class="cv-detail-body">
-                  <strong>Seoul National University</strong>
-                  <p>M.S. in Data Science · Advisor: Prof. Yohan Jo (HOLI LAB)</p>
-                </div>
-              </div>
+          <article class="pub-card">
+            <div class="pub-top">
+              <span class="venue-badge venue-workshop">ICML FoGen Workshop 2026</span>
             </div>
-            <div class="cv-row has-logo">
-              <span class="cv-date">Mar 2020 – Feb 2025</span>
-              <div class="cv-detail cv-detail-with-logo">
-                <img
-                  class="cv-logo"
-                  src="source/logos/snu.svg"
-                  alt="Seoul National University emblem"
-                  loading="lazy"
-                />
-                <div class="cv-detail-body">
-                  <strong>Seoul National University</strong>
-                  <p>B.S. in Mathematics</p>
-                </div>
-              </div>
+            <h3 class="pub-title">
+              <a href="papers/hidden-state-diffusion/">
+                Where Should Diffusion Enter a Language Model? Geometry-Guided Hidden-State
+                Replacement
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong</strong>, Hyoungjoon Lee, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="papers/hidden-state-diffusion/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2605.14368"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-sel-1"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
             </div>
-            <div class="cv-row has-logo">
-              <span class="cv-date">Mar 2019 – Feb 2020</span>
-              <div class="cv-detail cv-detail-with-logo">
-                <img
-                  class="cv-logo"
-                  src="source/logos/yonsei.svg"
-                  alt="Yonsei University emblem"
-                  loading="lazy"
-                />
-                <div class="cv-detail-body">
-                  <strong>Yonsei University</strong>
-                  <p>Mathematics</p>
-                </div>
-              </div>
+            <div id="tldr-sel-1" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Analyzes the geometry of pretrained Transformer
+              hidden-state spaces to determine where continuous diffusion should enter the network
+              and replace prefix computation.
             </div>
-            <div class="cv-row has-logo">
-              <span class="cv-date">Mar 2016 – Feb 2019</span>
-              <div class="cv-detail cv-detail-with-logo">
-                <img
-                  class="cv-logo"
-                  src="source/logos/hana.png"
-                  alt="Hana Academy Seoul emblem"
-                  loading="lazy"
-                />
-                <div class="cv-detail-body">
-                  <strong>Hana Academy Seoul</strong>
-                  <p>High School</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+          </article>
 
-        <section class="cv-section" aria-labelledby="cv-exp">
-          <h2 id="cv-exp">Research &amp; Industry Experience</h2>
-          <div class="cv-entries">
-            <div class="cv-row">
-              <span class="cv-date">Mar 2025 – Present</span>
-              <div class="cv-detail">
-                <strong>Graduate Researcher, HOLI LAB · Seoul National University</strong>
-                <p>
-                  Research on diffusion language models, representation geometry, and mechanistic
-                  interpretability—studying post-training mechanism shifts, selective state
-                  adaptation, and geometry-guided hidden-state diffusion replacement.
-                </p>
-              </div>
+          <article class="pub-card">
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">EMNLP 2026</span>
             </div>
-            <div class="cv-row">
-              <span class="cv-date">Nov 2023 – Aug 2025</span>
-              <div class="cv-detail">
-                <strong>Co-Founder &amp; Chief Scientific Officer · Aardvark</strong>
-                <p>
-                  Led research and product development at an AI EdTech startup building LLM-based
-                  English educational content and question-generation pipelines.
-                </p>
-              </div>
+            <h3 class="pub-title">
+              <a href="papers/mechanism-shift/">
+                Mechanism Shift During Post-training from Autoregressive to Masked Diffusion
+                Language Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              <strong>Injin Kong*</strong>, Hyoungjoon Lee*, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="papers/mechanism-shift/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://aclanthology.org/2026.emnlp-main.1072/"
+                target="_blank"
+                rel="noreferrer"
+                >ACL Anthology</a
+              >
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2601.14758"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <a
+                class="pub-btn"
+                href="https://github.com/holi-lab/Mechanism-Shift"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-sel-2"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
             </div>
-          </div>
-        </section>
+            <div id="tldr-sel-2" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Compares internal representations and circuits
+              before and after diffusion post-training, revealing how computation shifts toward
+              earlier layers on globally constrained tasks.
+            </div>
+          </article>
 
-        <section class="cv-section" aria-labelledby="cv-service">
-          <h2 id="cv-service">Academic Service</h2>
-          <ul class="service-list">
-            <li class="service-item">
-              <span class="service-badge service-main">ICLR 2027</span>
-              <span class="service-role">Main Conference Reviewer</span>
-              <span class="service-venue">International Conference on Learning Representations</span>
-            </li>
-            <li class="service-item">
-              <span class="service-badge">ICML 2026</span>
-              <span class="service-role">Workshop Reviewer</span>
-              <span class="service-venue">Pluralistic Alignment Workshop</span>
-            </li>
-            <li class="service-item">
-              <span class="service-badge">NeurIPS 2026</span>
-              <span class="service-role">Workshop Reviewer</span>
-              <span class="service-venue">Diffusion Language Models Workshop</span>
-            </li>
-          </ul>
-        </section>
+          <article class="pub-card">
+            <div class="pub-top">
+              <span class="venue-badge venue-conference">ICML 2026</span>
+            </div>
+            <h3 class="pub-title">
+              <a href="papers/dual-mechanisms/">
+                Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large
+                Language Models
+              </a>
+            </h3>
+            <p class="pub-authors">
+              Jongwook Han*, Jongwon Lim*, <strong>Injin Kong</strong>, Yohan Jo
+            </p>
+            <div class="pub-links">
+              <a class="pub-btn" href="papers/dual-mechanisms/">Project</a>
+              <a
+                class="pub-btn"
+                href="https://proceedings.mlr.press/v306/han26q.html"
+                target="_blank"
+                rel="noreferrer"
+                >PMLR</a
+              >
+              <a
+                class="pub-btn"
+                href="https://arxiv.org/abs/2509.24319"
+                target="_blank"
+                rel="noreferrer"
+                >arXiv</a
+              >
+              <a
+                class="pub-btn"
+                href="https://github.com/holi-lab/ValueMechanism"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <button
+                type="button"
+                class="pub-btn tldr-toggle"
+                aria-expanded="false"
+                aria-controls="tldr-sel-3"
+              >
+                TL;DR <span class="tldr-caret" aria-hidden="true">▾</span>
+              </button>
+            </div>
+            <div id="tldr-sel-3" class="pub-tldr" hidden>
+              <span class="tldr-label">TL;DR</span> Investigates internal mechanisms behind value
+              expression in LLMs, showing how similar behavioral outputs can arise from distinct
+              intrinsic and prompt-induced circuits.
+            </div>
+          </article>
+        </div>
 
-        <section class="cv-section" aria-labelledby="cv-teaching">
-          <h2 id="cv-teaching">Teaching</h2>
-          <div class="cv-entries">
-            <div class="cv-row">
-              <span class="cv-date">2025</span>
-              <div class="cv-detail">
-                <strong>Teaching Assistant, Computing 1</strong>
-                <p>Seoul National University</p>
-              </div>
-            </div>
-          </div>
-        </section>
+        <p class="equal-note">* Equal contribution</p>
+      </section>
 
-        <section class="cv-section" aria-labelledby="cv-awards">
-          <h2 id="cv-awards">Honors &amp; Awards</h2>
-          <div class="cv-entries">
-            <div class="cv-row">
-              <span class="cv-date">2023</span>
-              <div class="cv-detail">
-                <strong>Second Place</strong> — CJ Logistics Future Technology Challenge
-              </div>
-            </div>
-            <div class="cv-row">
-              <span class="cv-date">2019</span>
-              <div class="cv-detail">
-                <strong>Academic Excellence Award</strong> — Highest Academic Achievement, Yonsei
-                University
-              </div>
-            </div>
-            <div class="cv-row">
-              <span class="cv-date">2018</span>
-              <div class="cv-detail">
-                <strong>Gold Prize</strong> — Korean Mathematical Olympiad (KMO)
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
+      <section class="home-section" aria-labelledby="news-heading">
+        <div class="section-header">
+          <h2 id="news-heading">News</h2>
+          <a class="section-link" href="news/">All news →</a>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <span class="news-date">Dec 2026</span>
+            <p>
+              Two papers accepted to <strong>ICLR 2027</strong>:
+              <a
+                href="https://openreview.net/forum?id=5GGLZvMduy"
+                target="_blank"
+                rel="noreferrer"
+                >TimelineBench</a
+              >
+              and
+              <a href="https://arxiv.org/abs/2605.08965" target="_blank" rel="noreferrer"
+                >Can MLLMs Reason About Visual Persuasion?</a
+              >
+            </p>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Oct 2026</span>
+            <p>
+              <a
+                href="https://openreview.net/forum?id=5GGLZvMduy"
+                target="_blank"
+                rel="noreferrer"
+                >TimelineBench</a
+              >
+              accepted to <strong>NeurIPS 2026 IAEval Workshop</strong>; serving as a Main
+              Conference Reviewer for <strong>ICLR 2027</strong> and Workshop Reviewer for
+              <strong>NeurIPS 2026 Diffusion Language Models Workshop</strong>.
+            </p>
+          </li>
+          <li class="news-item">
+            <span class="news-date">Sep 2026</span>
+            <p>
+              Released two preprints on arXiv:
+              <a href="papers/unmask-the-state/">Unmask the State</a>
+              and
+              <a href="https://arxiv.org/abs/2609.37968" target="_blank" rel="noreferrer"
+                >SelfSearch</a
+              >.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="home-section" aria-labelledby="background-heading">
+        <div class="section-header">
+          <h2 id="background-heading">Background</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Before graduate school, I studied Mathematics at Seoul National University and
+            co-founded <strong>Aardvark</strong>, an AI EdTech startup where I served as Chief
+            Scientific Officer and built LLM-based English learning materials.
+          </p>
+          <p>
+            In that work, language models wrote fluent passages but often failed to create matching
+            exercises at the desired difficulty or format. I could fix the outputs, but I could not
+            explain why they failed. That experience shifted my focus from building applications to
+            understanding how language generation works and how models should be designed.
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -612,6 +521,6 @@
       </div>
     </footer>
 
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
   </body>
 </html>
